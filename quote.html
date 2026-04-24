@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Quote | SHA TECH</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="SHA TECH Logo" class="logo-img">
+                    SHA<span>TECH</span>
+                </a>
+            </div>
+            <nav>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="quote.html" class="quote-cart-btn" style="color: var(--accent-color);">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span class="quote-count" style="display: none;">0</span>
+                    <span style="font-size: 0.9rem; margin-left: 5px; font-weight: 500;">Quote</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Request a Quote</h1>
+            <p>Review the items you selected and submit your details to receive a customized quotation.</p>
+        </div>
+    </div>
+
+    <!-- Quote Section -->
+    <section class="py-5" style="background: #f9f9f9;">
+        <div class="container">
+            <div class="quote-wrapper">
+                
+                <!-- Selected Items List -->
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">Your Selected Products</h3>
+                    <div id="quote-items" class="quote-items-list">
+                        <!-- Items rendered by script.js -->
+                    </div>
+                    <div class="mt-4">
+                        <a href="products.html" class="btn btn-outline"><i class="fas fa-plus"></i> Add More Products</a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div>
+                    <div class="floating-glass-card">
+                        <h3 style="margin-bottom: 1.5rem;">Your Details</h3>
+                        <form action="https://formsubmit.co/info@shatech.example.com" method="POST">
+                            <!-- FormSubmit Config -->
+                            <input type="hidden" name="_subject" value="New Quote Request - SHA TECH">
+                            <input type="hidden" name="_next" value="https://shatech-example.com/thanks.html">
+                            <input type="hidden" name="_captcha" value="false">
+                            
+                            <!-- Hidden textarea to store the selected products -->
+                            <textarea name="Selected Products" id="selected-products" style="display: none;"></textarea>
+
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="Name" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="Company" class="form-control">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="Phone" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="Email" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Additional Message or Specifications</label>
+                                <textarea id="message" name="Message" class="form-control" placeholder="Specify quantities, preferred brands, or other configurations here..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fas fa-paper-plane"></i> Submit Quote Request</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <a href="tel:0777552100" class="float-btn call-btn" title="Call Us"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/94777552100" class="float-btn whatsapp-btn" target="_blank" title="WhatsApp Us"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>SHA TECH</h4>
+                    <p style="color: var(--text-muted);">Trusted Technology Partner for high-quality IT equipment and corporate solutions.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul style="color: var(--text-muted);">
+                        <li><i class="fas fa-map-marker-alt"></i> No. 49, Mahinda Place, Kirulapone</li>
+                        <li><i class="fas fa-phone"></i> 0777552100</li>
+                        <li><i class="fas fa-envelope"></i> info@shatech.example.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 SHA TECH. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
